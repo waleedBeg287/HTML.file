@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Finance Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="box" id="income-box">
+      <h2>Income</h2>
+      <p id="income-amount">₹0</p>
+    </div>
+    <div class="box" id="savings-box">
+      <h2>Savings</h2>
+      <p id="savings-amount">₹0</p>
+    </div>
+    <div class="box" id="expenses-box">
+      <h2>Expenses</h2>
+      <p id="expenses-amount">₹0</p>
+    </div>
+  </header>
+
+  <main class="main-1">
+    <div class="input-section">
+      <h3>Add Income</h3>
+      <input type="number" id="income-input" placeholder="Enter income amount" />
+      <button onclick="addIncome()">Add Income</button>
+    </div>
+
+    <div class="input-section">
+      <h3>Add Expense</h3>
+      <input type="number" id="expense-input" placeholder="Enter expense amount" />
+      <button onclick="addExpense()">Add Expense</button>
+    </div>
+  </main>
+  <footer class="footer-name">
+    <h1>
+        DA CHARITY FEED FOUNDATION
+    </h1>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
